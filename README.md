@@ -1,7 +1,7 @@
 <div align="center">
 
 # BIGVIRTUE1 — All-in-One Local Encryption & File Management Ecosystem
-**Commander · Crypt · BVF · Paint Vault · Guardian**  
+**Commander · Crypt · BVF · Paint Vault · Guardian · Plus **  
 *Windows · Linux · Android (In Development)*
 
 <img width="1408" height="768" alt="bigvirtue1" src="https://github.com/user-attachments/assets/728fc5a8-6af3-4590-8542-9896ebed03c0" />
